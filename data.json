@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T07:41:40.047624+08:00",
-  "item_count": 34,
+  "updated_at": "2026-12-31T09:01:21.868510+08:00",
+  "item_count": 30,
   "items": [
     {
       "title": "长三角工业软件和智能制造大会在沪举行 临港推动工业软件首试首用",
@@ -21,7 +21,7 @@
         "主题:具身智能",
         "主题:智能制造",
         "主题:自动化",
-        "新鲜度:3天内(2.7天)",
+        "新鲜度:3天内(2.8天)",
         "标题命中:区域:长三角",
         "标题命中:主题:智能制造",
         "强相关:高校"
@@ -59,6 +59,72 @@
       "entity_confidence": "rule"
     },
     {
+      "title": "行业银行看恒丰④︱读懂人形机器人产业 不以过去定义未来",
+      "url": "https://finance.sina.com.cn/money/bank/2026-12-28/doc-inkfsswc5189272.shtml",
+      "source": "finance.sina.com.cn",
+      "published_at": "2026-12-28T10:12:00+08:00",
+      "feed": "bing:无锡 人形机器人",
+      "rss_description": "中央经济工作会议提出，要推动科技创新和产业创新深度融合，畅通科技、产业、金融循环，完善适应科技创新规律的金融服务模式。 理解创新规律，才能让金融服务适应产业创新节奏。恒丰银行深入研究多个科技产业创新规律，从服务理念、评价维度、产品工具、审批机制、风控模式等方面不断优化金融服务模式，提升服务实体经济质效。 今天，让我们来一起探究—— 人形机器人产业 当前，我国人形机器人产业正迎来规模化应用的重要拐点 ...",
+      "_is_new_candidate": true,
+      "domain": "finance.sina.com.cn",
+      "trusted": false,
+      "source_tier": 1,
+      "fingerprint": "4ac798febf7f3d303ebf8c8dc0804ca7537bdb4c",
+      "relevance_score": 60,
+      "ranking_reasons": [
+        "区域:无锡",
+        "主题:机器人",
+        "主题:具身智能",
+        "主题:人形机器人",
+        "主题:自动化",
+        "新鲜度:3天内(3.0天)",
+        "标题命中:主题:机器人",
+        "标题命中:主题:人形机器人",
+        "正文:信息较完整",
+        "强相关:落地",
+        "强相关:工厂",
+        "强相关:产线"
+      ],
+      "summary_confidence": "low",
+      "tags": [
+        "无锡",
+        "机器人",
+        "具身智能",
+        "自动化",
+        "落地"
+      ],
+      "organizations": [
+        "位于江苏无锡的上市公司",
+        "浙江大学"
+      ],
+      "regions": [
+        "无锡"
+      ],
+      "topics": [
+        {
+          "slug": "robotics",
+          "label": "机器人"
+        },
+        {
+          "slug": "smart-manufacturing",
+          "label": "智能制造"
+        },
+        {
+          "slug": "embodied-ai",
+          "label": "具身智能"
+        },
+        {
+          "slug": "automation",
+          "label": "自动化"
+        }
+      ],
+      "network_density": 5,
+      "region_labels": [
+        "无锡"
+      ],
+      "entity_confidence": "rule"
+    },
+    {
       "title": "人形机器人相关业务占比不足0.6% 华新精科股价何以“高飞”？",
       "url": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfshhm0215062.shtml",
       "source": "finance.sina.com.cn",
@@ -75,7 +141,7 @@
         "区域:无锡",
         "主题:机器人",
         "主题:人形机器人",
-        "新鲜度:7天内(3.3天)",
+        "新鲜度:7天内(3.4天)",
         "标题命中:主题:机器人",
         "标题命中:主题:人形机器人",
         "强相关:项目"
@@ -169,23 +235,30 @@
       "trusted": false,
       "source_tier": 1,
       "fingerprint": "53b0ab153749a1e419d6ddbc59975daec525533f",
-      "relevance_score": 33,
+      "relevance_score": 46,
       "ranking_reasons": [
         "区域:苏州",
         "主题:机器人",
+        "主题:算法",
+        "主题:机器视觉",
         "主题:AI",
-        "新鲜度:7天内(4.5天)",
+        "新鲜度:7天内(4.6天)",
         "标题命中:区域:苏州",
-        "标题命中:主题:机器人"
+        "标题命中:主题:机器人",
+        "正文:信息较完整",
+        "强相关:研究院"
       ],
       "summary_confidence": "low",
       "tags": [
         "苏州",
         "人工智能",
-        "机器人"
+        "机器人",
+        "机器视觉",
+        "科研"
       ],
       "organizations": [
-        "农业科技有限公司"
+        "农业科技有限公司",
+        "清华大学"
       ],
       "regions": [
         "苏州"
@@ -194,9 +267,13 @@
         {
           "slug": "robotics",
           "label": "机器人"
+        },
+        {
+          "slug": "machine-vision",
+          "label": "机器视觉"
         }
       ],
-      "network_density": 2,
+      "network_density": 3,
       "region_labels": [
         "苏州"
       ],
@@ -218,7 +295,7 @@
       "ranking_reasons": [
         "区域:长三角",
         "主题:AI",
-        "新鲜度:7天内(5.0天)",
+        "新鲜度:7天内(5.1天)",
         "标题命中:区域:长三角",
         "标题命中:主题:AI"
       ],
@@ -262,7 +339,7 @@
       "ranking_reasons": [
         "区域:苏州",
         "主题:AI",
-        "新鲜度:7天内(5.2天)",
+        "新鲜度:7天内(5.3天)",
         "标题命中:区域:苏州",
         "标题命中:主题:AI"
       ],
@@ -298,7 +375,7 @@
       "ranking_reasons": [
         "区域:无锡",
         "主题:AI",
-        "新鲜度:7天内(5.4天)",
+        "新鲜度:7天内(5.5天)",
         "标题命中:主题:AI"
       ],
       "summary_confidence": "low",
@@ -389,7 +466,7 @@
         "区域:无锡",
         "主题:机器人",
         "主题:工业机器人",
-        "新鲜度:7天内(6.7天)",
+        "新鲜度:7天内(6.8天)",
         "标题命中:主题:机器人"
       ],
       "summary_confidence": "low",
@@ -483,7 +560,7 @@
         "区域:苏州",
         "主题:机器人",
         "主题:具身智能",
-        "新鲜度:14天内(7.1天)",
+        "新鲜度:14天内(7.2天)",
         "标题命中:主题:机器人"
       ],
       "summary_confidence": "low",
@@ -578,7 +655,7 @@
         "主题:人工智能",
         "主题:机器人",
         "主题:人形机器人",
-        "新鲜度:14天内(7.9天)",
+        "新鲜度:14天内(8.0天)",
         "标题命中:主题:机器人",
         "标题命中:主题:人形机器人",
         "强相关:合作"
@@ -623,7 +700,7 @@
         "区域:无锡",
         "主题:大模型",
         "主题:算力",
-        "新鲜度:14天内(8.1天)",
+        "新鲜度:14天内(8.2天)",
         "标题命中:区域:无锡",
         "标题命中:主题:算力",
         "强相关:项目",
@@ -723,7 +800,7 @@
         "主题:大模型",
         "主题:工业ai",
         "主题:AI",
-        "新鲜度:14天内(8.9天)",
+        "新鲜度:14天内(9.0天)",
         "标题命中:区域:无锡",
         "标题命中:主题:工业ai",
         "标题命中:主题:AI"
@@ -776,7 +853,7 @@
       "ranking_reasons": [
         "区域:无锡",
         "主题:人工智能",
-        "新鲜度:14天内(8.9天)",
+        "新鲜度:14天内(9.0天)",
         "标题命中:区域:无锡",
         "标题命中:主题:人工智能",
         "强相关:落地",
@@ -861,7 +938,7 @@
         "主题:机器人",
         "主题:具身智能",
         "主题:AI",
-        "新鲜度:14天内(11.7天)",
+        "新鲜度:14天内(11.8天)",
         "标题命中:区域:苏州",
         "标题命中:区域:长三角",
         "标题命中:主题:机器人",
@@ -1021,7 +1098,7 @@
       "ranking_reasons": [
         "区域:苏州",
         "主题:机器人",
-        "新鲜度:偏旧(14.9天)",
+        "新鲜度:偏旧(15.0天)",
         "标题命中:主题:机器人",
         "强相关:融资"
       ],
@@ -1064,7 +1141,7 @@
       "ranking_reasons": [
         "区域:苏州",
         "主题:机器人",
-        "新鲜度:偏旧(16.3天)",
+        "新鲜度:偏旧(16.4天)",
         "标题命中:主题:机器人"
       ],
       "summary_confidence": "low",
@@ -1271,7 +1348,7 @@
       "url": "https://news.qq.com/rain/a/20261209A0FR0500",
       "source": "news.qq.com",
       "published_at": "2026-12-09T20:19:00+08:00",
-      "feed": "bing:无锡 AI",
+      "feed": "bing:无锡AI",
       "rss_description": "12月3日至4日，“AI浪潮下互联网优质内容共创”互动交流暨2026国内知名微信公众号主编无锡行活动成功举办。本次活动由无锡市委网信办、现代快报社主办，锡山区委宣传部（网信办）、滨湖区委宣传部（网信办）承办，汇聚国内财经与新媒体平台公众号主编 ...",
       "_is_new_candidate": true,
       "domain": "news.qq.com",
@@ -1303,224 +1380,11 @@
       "entity_confidence": "rule"
     },
     {
-      "title": "连获三项荣誉！长三角这家科技企业展示具身智能全链路实力",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcmuzk2756393.shtml",
-      "source": "finance.sina.com.cn",
-      "published_at": "2026-12-08T13:40:00+08:00",
-      "feed": "bing:长三角 具身智能",
-      "rss_description": "近日，长三角科创企业云深处科技股份有限公司在科技项目、创新平台和科技奖项方面取得三项新进展：《具身智能基础大模型及垂直领域应用》入选浙江省2027年度“尖兵领雁+X”科技计划“尖兵”项目；浙江省足式机器人重点企业研究院获认定为2026年度浙江省 ...",
-      "_is_new_candidate": true,
-      "domain": "finance.sina.com.cn",
-      "trusted": false,
-      "source_tier": 1,
-      "fingerprint": "ea576748d2374382e12a7d166bcc89cbabeeb497",
-      "relevance_score": 41,
-      "ranking_reasons": [
-        "区域:长三角",
-        "主题:机器人",
-        "主题:具身智能",
-        "主题:大模型",
-        "新鲜度:偏旧(22.8天)",
-        "标题命中:区域:长三角",
-        "标题命中:主题:具身智能",
-        "强相关:项目",
-        "强相关:研究院"
-      ],
-      "summary_confidence": "low",
-      "tags": [
-        "长三角",
-        "机器人",
-        "具身智能",
-        "大模型",
-        "项目"
-      ],
-      "organizations": [],
-      "regions": [
-        "长三角"
-      ],
-      "topics": [
-        {
-          "slug": "robotics",
-          "label": "机器人"
-        },
-        {
-          "slug": "embodied-ai",
-          "label": "具身智能"
-        },
-        {
-          "slug": "llm",
-          "label": "大模型"
-        }
-      ],
-      "network_density": 4,
-      "region_labels": [
-        "长三角"
-      ],
-      "entity_confidence": "rule"
-    },
-    {
-      "title": "算力赋能制造筑基 临平打造长三角具身智能产业协同示范区",
-      "url": "https://news.qq.com/rain/a/20261207A0A1TA00",
-      "source": "news.qq.com",
-      "published_at": "2026-12-07T16:20:00+08:00",
-      "feed": "bing:长三角 具身智能",
-      "rss_description": "2025年政府工作报告首次将“具身智能”纳入未来产业培育范畴，“十五五”规划纲要进一步明确推动具身智能成为新的经济增长点，长三角依托科创与制造优势，已然成为这条赛道上先行探索的核心板块。 算力小镇 12月4日，2026长三角具身智能产业开放合作大会 ...",
-      "_is_new_candidate": true,
-      "domain": "news.qq.com",
-      "trusted": false,
-      "source_tier": 1,
-      "fingerprint": "8f739dd2756b4f32cf001e2c8b6ab6cda72546b0",
-      "relevance_score": 28,
-      "ranking_reasons": [
-        "区域:长三角",
-        "主题:具身智能",
-        "主题:算力",
-        "新鲜度:偏旧(23.6天)",
-        "标题命中:区域:长三角",
-        "标题命中:主题:具身智能",
-        "标题命中:主题:算力",
-        "强相关:合作"
-      ],
-      "summary_confidence": "low",
-      "tags": [
-        "长三角",
-        "具身智能",
-        "合作",
-        "论坛"
-      ],
-      "organizations": [],
-      "regions": [
-        "长三角"
-      ],
-      "topics": [
-        {
-          "slug": "embodied-ai",
-          "label": "具身智能"
-        },
-        {
-          "slug": "ai-chip",
-          "label": "AI芯片"
-        }
-      ],
-      "network_density": 3,
-      "region_labels": [
-        "长三角"
-      ],
-      "entity_confidence": "rule"
-    },
-    {
-      "title": "“工业具身智能第一股”上市！将在无锡布局",
-      "url": "https://finance.sina.com.cn/wm/2026-12-04/doc-inkayctk9634533.shtml",
-      "source": "finance.sina.com.cn",
-      "published_at": "2026-12-04T15:34:00+08:00",
-      "feed": "bing:无锡 具身智能",
-      "rss_description": "12月4日， 微亿智造 （股票代码：03275.HK）正式登陆港交所主板， 成为港股市场“工业具身智能第一股” 。作为国内工业物理AI规模化落地的领军企业，微亿智造将与梁溪科技城开展具身智能项目合作，深度对接无锡产业发展需求。",
-      "_is_new_candidate": true,
-      "domain": "finance.sina.com.cn",
-      "trusted": false,
-      "source_tier": 1,
-      "fingerprint": "4664a5203a2fd451d0d0526a90b8e8fcaf11b8e8",
-      "relevance_score": 44,
-      "ranking_reasons": [
-        "区域:无锡",
-        "主题:具身智能",
-        "主题:AI",
-        "新鲜度:偏旧(26.7天)",
-        "标题命中:区域:无锡",
-        "标题命中:主题:具身智能",
-        "强相关:项目",
-        "强相关:合作",
-        "强相关:落地"
-      ],
-      "summary_confidence": "low",
-      "tags": [
-        "无锡",
-        "人工智能",
-        "具身智能",
-        "项目",
-        "合作"
-      ],
-      "organizations": [],
-      "regions": [
-        "无锡"
-      ],
-      "topics": [
-        {
-          "slug": "embodied-ai",
-          "label": "具身智能"
-        }
-      ],
-      "network_density": 2,
-      "region_labels": [
-        "无锡"
-      ],
-      "entity_confidence": "rule"
-    },
-    {
-      "title": "数据当“养料”，无锡打造最适配产线的具身智能落地方案",
-      "url": "https://news.qq.com/rain/a/20261204A09BZB00",
-      "source": "news.qq.com",
-      "published_at": "2026-12-04T14:00:00+08:00",
-      "feed": "bing:无锡 具身智能",
-      "rss_description": "具身智能的真正价值在于制造一线，无锡AI智造企业正从应用场景起笔、以数据筑基、凭应用落脚，打造“场景—数据—应用—模型”的全链路闭环。12月3日—4日，“AI浪潮下互联网优质内容共创”互动交流暨2026国内知名微信公众号主编无锡行活动举办。12月4日上午，调研团走进位于锡山长三角工业芯谷的华智（无锡）人工智能科技 ...",
-      "_is_new_candidate": true,
-      "domain": "news.qq.com",
-      "trusted": false,
-      "source_tier": 1,
-      "fingerprint": "c66d3b3f32eab4eed1c3af2ca61dc50365e8aecc",
-      "relevance_score": 52,
-      "ranking_reasons": [
-        "区域:无锡",
-        "区域:长三角",
-        "主题:人工智能",
-        "主题:具身智能",
-        "主题:AI",
-        "新鲜度:偏旧(26.7天)",
-        "标题命中:区域:无锡",
-        "标题命中:主题:具身智能",
-        "强相关:落地",
-        "强相关:产线"
-      ],
-      "summary_confidence": "low",
-      "tags": [
-        "无锡",
-        "长三角",
-        "人工智能",
-        "具身智能",
-        "政策"
-      ],
-      "organizations": [],
-      "regions": [
-        "无锡",
-        "长三角"
-      ],
-      "topics": [
-        {
-          "slug": "smart-manufacturing",
-          "label": "智能制造"
-        },
-        {
-          "slug": "embodied-ai",
-          "label": "具身智能"
-        },
-        {
-          "slug": "llm",
-          "label": "大模型"
-        }
-      ],
-      "network_density": 5,
-      "region_labels": [
-        "无锡",
-        "长三角"
-      ],
-      "entity_confidence": "rule"
-    },
-    {
       "title": "从“物联”到“智联” 无锡AI产业迈向千亿规模",
       "url": "http://district.ce.cn/newarea/roll/202612/t20261204_3319762.shtml",
       "source": "district.ce.cn",
       "published_at": "2026-12-04T08:23:00+08:00",
-      "feed": "bing:无锡 AI",
+      "feed": "bing:无锡AI",
       "rss_description": "2026年，无锡成为国内首个获批国家人工智能产业创新应用先导区的地级市，如何应用、何以先导，成为无锡在AI时代的新课题。 依托物联网和集成电路的优势产业基础，人工智能正加速成为无锡新的千亿产值行业。无锡还统筹全市资源，推进算力中心和高质量 ...",
       "_is_new_candidate": true,
       "domain": "district.ce.cn",
@@ -1564,7 +1428,7 @@
       "url": "https://finance.sina.com.cn/roll/2026-12-04/doc-inkaxxmr5757278.shtml",
       "source": "finance.sina.com.cn",
       "published_at": "2026-12-04T00:00:00+08:00",
-      "feed": "bing:无锡 具身智能",
+      "feed": "bing:无锡 工业AI",
       "rss_description": "今天，微亿智造（股票代码：03275.HK）正式登陆港交所主板，成为港股市场“工业具身智能第一股”。 作为梁溪区、梁溪科技城投资的具身智能龙头链主，微亿智造在梁溪科技城落地具身智能项目，深度对接无锡产业发展需求。 这是继今年6月仙工智能摘得港股“机器人大脑第一股”之后，半年内梁溪板块机器人产业军团迎来的第二家上市链主企业。连续集齐两大细分领域“第一股”，标志着无锡机器人产业集群的核心引领效应持续放 ...",
       "_is_new_candidate": true,
       "domain": "finance.sina.com.cn",
@@ -1576,7 +1440,7 @@
         "区域:无锡",
         "主题:机器人",
         "主题:具身智能",
-        "新鲜度:偏旧(27.3天)",
+        "新鲜度:偏旧(27.4天)",
         "标题命中:区域:无锡",
         "标题命中:主题:具身智能",
         "强相关:项目",
@@ -1609,59 +1473,6 @@
         "无锡"
       ],
       "entity_confidence": "rule"
-    },
-    {
-      "title": "A股现7亿元物理AI算力大单 具身智能算力需求开始放量？",
-      "url": "https://news.qq.com/rain/a/20261129A0DALI00",
-      "source": "news.qq.com",
-      "published_at": "2026-11-29T20:57:00+08:00",
-      "feed": "bing:无锡 具身智能",
-      "rss_description": "财联社11月29日讯（记者 付静）近日，弘信电子（300657.SZ）公告称，控股子公司无锡燧弘华创科技有限公司与Z公司签署《算力技术服务协议》，合同含税总金额为7.45亿元，无锡燧弘将向Z公司提供算力技术服务。 值得注意的是，客户Z公司经营主要涉及具身智能及物理AI，近几年A股上市公司频繁签下的算力大单中，明确指向具身智能及物理AI领域客户的并不多见。 本周举行的2026物理AI产业峰会上，财联 ...",
-      "_is_new_candidate": true,
-      "domain": "news.qq.com",
-      "trusted": false,
-      "source_tier": 1,
-      "fingerprint": "fcbdc494f03cc0630344aa03039dd4dfcfc1e778",
-      "relevance_score": 27,
-      "ranking_reasons": [
-        "区域:无锡",
-        "主题:具身智能",
-        "主题:算力",
-        "主题:AI",
-        "新鲜度:偏旧(31.4天)",
-        "标题命中:主题:具身智能",
-        "标题命中:主题:算力"
-      ],
-      "summary_confidence": "low",
-      "tags": [
-        "无锡",
-        "人工智能",
-        "具身智能"
-      ],
-      "organizations": [
-        "控股子公司无锡燧弘华创科技有限公司",
-        "无锡燧弘将向Z公司",
-        "近几年A股上市公司",
-        "客户Z公司"
-      ],
-      "regions": [
-        "无锡"
-      ],
-      "topics": [
-        {
-          "slug": "embodied-ai",
-          "label": "具身智能"
-        },
-        {
-          "slug": "ai-chip",
-          "label": "AI芯片"
-        }
-      ],
-      "network_density": 3,
-      "region_labels": [
-        "无锡"
-      ],
-      "entity_confidence": "rule"
     }
   ],
   "topics": [
@@ -1673,7 +1484,7 @@
     {
       "slug": "embodied-ai",
       "label": "具身智能",
-      "count": 16
+      "count": 12
     },
     {
       "slug": "smart-manufacturing",
@@ -1683,12 +1494,17 @@
     {
       "slug": "ai-chip",
       "label": "AI芯片",
-      "count": 6
+      "count": 4
     },
     {
       "slug": "llm",
       "label": "大模型",
-      "count": 6
+      "count": 4
+    },
+    {
+      "slug": "automation",
+      "label": "自动化",
+      "count": 2
     },
     {
       "slug": "industrial-ai",
@@ -1696,8 +1512,8 @@
       "count": 2
     },
     {
-      "slug": "automation",
-      "label": "自动化",
+      "slug": "machine-vision",
+      "label": "机器视觉",
       "count": 1
     }
   ],
@@ -1705,17 +1521,17 @@
     {
       "slug": "yangtze-delta",
       "label": "长三角",
-      "topic_count": 6
+      "topic_count": 5
     },
     {
       "slug": "wuxi",
       "label": "无锡",
-      "topic_count": 6
+      "topic_count": 7
     },
     {
       "slug": "suzhou",
       "label": "苏州",
-      "topic_count": 3
+      "topic_count": 4
     }
   ]
 }
